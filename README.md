@@ -65,3 +65,7 @@ Model and large-tool-set observations are dated, limited samples. They are not u
 - [Docker Desktop for Windows](https://docs.docker.com/desktop/setup/install/windows-install/)
 - [OpenAI Codex documentation](https://developers.openai.com/codex/)
 - [OpenAI Terms of Use](https://openai.com/policies/terms-of-use/)
+
+## License / 许可协议
+
+[MIT License](LICENSE) © 2026 Akiro
